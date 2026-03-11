@@ -1,0 +1,6 @@
+{
+  "snapshot": [
+    {"key":"queue","type":"list","value":["job2"]},
+    {"key":"counter","type":"integer","value":"2"}
+  ]
+}
